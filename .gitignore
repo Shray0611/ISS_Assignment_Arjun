@@ -1,3 +1,5 @@
+.gitignore
+
 # Java build output
 *.class
 target/
@@ -8,9 +10,10 @@ bin/
 # IDE and editor files
 .idea/
 .vscode/*
-!.vscode/launch.json
+.vscode/launch.json
 *.iml
 
 # Operating system files
 .DS_Store
 Thumbs.db
+
