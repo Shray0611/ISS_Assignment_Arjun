@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Student Registration</h2>
+
+        <form id="registrationForm" novalidate>
+            <!-- Text Input -->
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName"
+                       placeholder="Enter your full name" maxlength="50" required>
+                <small class="error" id="nameError"></small>
+            </div>
+
+            <!-- Email Input -->
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="example@domain.com" required>
+                <small class="error" id="emailError"></small>
+            </div>
+
+            <!-- Password Input -->
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password"
+                       placeholder="Min 6 characters" minlength="6" required>
+                <small class="error" id="passwordError"></small>
+            </div>
+
+            <!-- Confirm Password -->
+            <div class="form-group">
+                <label for="confirmPassword">Confirm Password</label>
+                <input type="password" id="confirmPassword" name="confirmPassword"
+                       placeholder="Re-enter password" required>
+                <small class="error" id="confirmPasswordError"></small>
+            </div>
+
+            <!-- Number & Date Inputs -->
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" min="16" max="60" placeholder="18" required>
+                    <small class="error" id="ageError"></small>
+                </div>
+                <div class="form-group">
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" name="dob" required>
+                    <small class="error" id="dobError"></small>
+                </div>
+            </div>
+
+            <!-- Radio Buttons (fieldset + legend) -->
+            <fieldset class="form-group">
+                <legend>Gender</legend>
+                <label class="inline"><input type="radio" name="gender" value="Male"> Male</label>
+                <label class="inline"><input type="radio" name="gender" value="Female"> Female</label>
+                <label class="inline"><input type="radio" name="gender" value="Other"> Other</label>
+                <small class="error" id="genderError"></small>
+            </fieldset>
+
+            <!-- Select Dropdown -->
+            <div class="form-group">
+                <label for="branch">Branch</label>
+                <select id="branch" name="branch" required>
+                    <option value="">-- Select Branch --</option>
+                    <option value="IT">Information Technology</option>
+                    <option value="CS">Computer Engineering</option>
+                    <option value="EXTC">Electronics & Telecom</option>
+                </select>
+                <small class="error" id="branchError"></small>
+            </div>
+
+            <!-- Checkboxes -->
+            <fieldset class="form-group">
+                <legend>Skills</legend>
+                <label class="inline"><input type="checkbox" name="skills" value="Java"> Java</label>
+                <label class="inline"><input type="checkbox" name="skills" value="SQL"> SQL</label>
+                <label class="inline"><input type="checkbox" name="skills" value="Web"> HTML/CSS/JS</label>
+            </fieldset>
+
+            <!-- Textarea -->
+            <div class="form-group">
+                <label for="bio">About You</label>
+                <textarea id="bio" name="bio" rows="3" placeholder="Brief introduction (optional)"></textarea>
+            </div>
+
+            <!-- Terms Checkbox -->
+            <div class="form-group">
+                <label class="inline">
+                    <input type="checkbox" id="terms" name="terms"> I agree to the Terms & Conditions
+                </label>
+                <small class="error" id="termsError"></small>
+            </div>
+
+            <!-- Buttons -->
+            <div class="button-row">
+                <button type="submit" class="btn-primary">Register</button>
+                <button type="reset" class="btn-secondary">Reset</button>
+            </div>
+
+            <p id="successMessage" class="success"></p>
+        </form>
+    </div>
+
+    <script src="validation.js"></script>
+</body>
+</html>

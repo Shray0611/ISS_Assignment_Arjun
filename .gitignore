@@ -1,0 +1,16 @@
+# Java build output
+*.class
+target/
+build/
+out/
+bin/
+
+# IDE and editor files
+.idea/
+.vscode/*
+!.vscode/launch.json
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
