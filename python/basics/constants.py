@@ -1,0 +1,11 @@
+PI = 3.14159
+MAX_USERS = 100
+COMPANY_NAME = "ISS"
+
+print(PI)
+print(MAX_USERS)
+print(COMPANY_NAME)
+
+PI = 3.14
+
+print(PI)
